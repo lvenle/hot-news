@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔥 热点聚合</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      min-height: 100vh;
+      color: #fff;
+      padding: 20px;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      margin-bottom: 30px;
+    }
+    h1 {
+      font-size: 3rem;
+      background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+    .update-time {
+      color: #888;
+      font-size: 0.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 20px;
+    }
+    .section {
+      background: rgba(255,255,255,0.05);
+      border-radius: 15px;
+      padding: 20px;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .section h2 {
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+      color: #00d4ff;
+      border-bottom: 2px solid rgba(0,212,255,0.3);
+      padding-bottom: 10px;
+    }
+    ul { list-style: none; }
+    li {
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    li:last-child { border-bottom: none; }
+    .rank {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      background: rgba(0,212,255,0.2);
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      color: #00d4ff;
+      flex-shrink: 0;
+    }
+    a {
+      color: #fff;
+      text-decoration: none;
+      flex: 1;
+      min-width: 200px;
+      line-height: 1.5;
+    }
+    a:hover { color: #00d4ff; }
+    .hot {
+      background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      white-space: nowrap;
+    }
+    .meta {
+      color: #888;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+    .desc {
+      width: 100%;
+      color: #aaa;
+      font-size: 0.85rem;
+      margin-top: 4px;
+      padding-left: 32px;
+    }
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #666;
+      font-size: 0.85rem;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 2rem; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔥 热点聚合</h1>
+      <p class="update-time">更新时间: 2026-02-21T16:21:44.370Z</p>
+    </header>
+    <div class="grid">
+      
+      <div class="section">
+        <h2>📱 微博热搜</h2>
+        <ul>
+          
+            <li>
+              <span class="rank">1</span>
+              <a href="https://s.weibo.com/weibo?q=%E5%89%8D%E6%96%B9%E6%97%A0%E5%8E%95%E6%89%80%E6%97%A0%E7%83%A4%E8%82%A0%E6%97%A0%E8%8C%B6%E5%8F%B6%E8%9B%8B" target="_blank">前方无厕所无烤肠无茶叶蛋</a>
+              <span class="hot">90.0万</span>
+            </li>
+          
+            <li>
+              <span class="rank">2</span>
+              <a href="https://s.weibo.com/weibo?q=%E9%95%96%E4%BA%BA" target="_blank">镖人</a>
+              <span class="hot">65.3万</span>
+            </li>
+          
+            <li>
+              <span class="rank">3</span>
+              <a href="https://s.weibo.com/weibo?q=%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%B9%B4" target="_blank">热气腾腾的中国年</a>
+              <span class="hot">53.2万</span>
+            </li>
+          
+            <li>
+              <span class="rank">4</span>
+              <a href="https://s.weibo.com/weibo?q=%E6%9D%8E%E6%98%80%E9%94%90%E6%8B%8D%E5%AE%8B%E9%9B%A8%E7%90%A6" target="_blank">李昀锐拍宋雨琦</a>
+              <span class="hot">37.7万</span>
+            </li>
+          
+            <li>
+              <span class="rank">5</span>
+              <a href="https://s.weibo.com/weibo?q=%E6%B8%B8%E5%AE%A2%E6%8C%A4%E5%88%B0%E6%82%94%E4%B8%8D%E5%BD%93%E5%88%9D%E4%B8%8D%E5%A6%82%E5%9C%A8%E5%AE%B6%E5%88%B7%E6%89%8B%E6%9C%BA" target="_blank">游客挤到悔不当初不如在家刷手机</a>
+              <span class="hot">18.1万</span>
+            </li>
+          
+            <li>
+              <span class="rank">6</span>
+              <a href="https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%20%E6%88%91%E5%AE%B6923" target="_blank">白鹿 我家923</a>
+              <span class="hot">17.1万</span>
+            </li>
+          
+            <li>
+              <span class="rank">7</span>
+              <a href="https://s.weibo.com/weibo?q=%E6%9E%97%E5%AD%9D%E5%9F%88%E5%8F%91%E5%8D%9A%E6%80%BB%E7%BB%93%E5%86%AC%E5%A5%A5" target="_blank">林孝埈发博总结冬奥</a>
+              <span class="hot">15.3万</span>
+            </li>
+          
+            <li>
+              <span class="rank">8</span>
+              <a href="https://s.weibo.com/weibo?q=%E8%BE%BD%E5%AE%81%E6%98%A5%E6%99%9A%E6%9C%80%E5%A4%A7%E9%BB%91%E9%A9%AC%E5%B0%8F%E5%93%81%E4%BB%A5%E8%B2%8C%E5%8F%96%E4%BA%BA" target="_blank">辽宁春晚最大黑马小品以貌取人</a>
+              <span class="hot">14.5万</span>
+            </li>
+          
+            <li>
+              <span class="rank">9</span>
+              <a href="https://s.weibo.com/weibo?q=%E5%BE%8B%E5%B8%88%E8%A7%A3%E8%AF%BB15%E5%B2%81%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%BD%93%E8%A1%97%E6%9A%B4%E6%89%93%E4%BA%8B%E4%BB%B6" target="_blank">律师解读15岁女孩被当街暴打事件</a>
+              <span class="hot">14.4万</span>
+            </li>
+          
+            <li>
+              <span class="rank">10</span>
+              <a href="https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E7%AC%AC%E5%85%AB%E4%BD%8D%E5%87%BA%E5%9C%BA" target="_blank">谷爱凌第八位出场</a>
+              <span class="hot">13.6万</span>
+            </li>
+          
+        </ul>
+      </div>
+    
+      <div class="section">
+        <h2>🌍 Reddit World News</h2>
+        <ul>
+          
+            <li>
+              <span class="rank">1</span>
+              <a href="https://reddit.com/r/worldnews/comments/1ra2l7d/uk_government_considers_removing_andrew_from/" target="_blank">UK Government considers removing Andrew from royal line of succession</a>
+              <span class="meta">👍 18,334 💬 1,185</span>
+            </li>
+          
+            <li>
+              <span class="rank">2</span>
+              <a href="https://reddit.com/r/worldnews/comments/1ran7sa/gordon_brown_hands_new_sex_trafficking_dossier_to/" target="_blank">Gordon Brown hands new sex trafficking dossier to police</a>
+              <span class="meta">👍 11,121 💬 502</span>
+            </li>
+          
+            <li>
+              <span class="rank">3</span>
+              <a href="https://reddit.com/r/worldnews/comments/1ra35ry/zelensky_says_ukraine_has_liberated_300_square/" target="_blank">Zelensky says Ukraine Has Liberated 300 Square Kilometers in Southern Counteroffensive</a>
+              <span class="meta">👍 6,459 💬 127</span>
+            </li>
+          
+            <li>
+              <span class="rank">4</span>
+              <a href="https://reddit.com/r/worldnews/comments/1ra6fvc/poland_pulls_out_of_treaty_banning_antipersonnel/" target="_blank">Poland pulls out of treaty banning antipersonnel mines, says it will use them to defend against Russia</a>
+              <span class="meta">👍 4,824 💬 246</span>
+            </li>
+          
+            <li>
+              <span class="rank">5</span>
+              <a href="https://reddit.com/r/worldnews/comments/1ra9jjs/drone_hits_russian_ballistic_missile_factory_over/" target="_blank">Drone hits Russian ballistic missile factory over 1,300 km from Ukraine's border, officials, media report</a>
+              <span class="meta">👍 2,149 💬 60</span>
+            </li>
+          
+            <li>
+              <span class="rank">6</span>
+              <a href="https://reddit.com/r/worldnews/comments/1ra91uk/russia_arrests_head_of_demographic_institute_as/" target="_blank">Russia Arrests Head of Demographic Institute as Fertility Rate Plunges to Record Low</a>
+              <span class="meta">👍 2,025 💬 174</span>
+            </li>
+          
+            <li>
+              <span class="rank">7</span>
+              <a href="https://reddit.com/r/worldnews/comments/1ra3wgs/hungary_blocks_90bn_loan_for_ukraine_fta/" target="_blank">Hungary blocks €90bn loan for Ukraine – FTA</a>
+              <span class="meta">👍 1,668 💬 274</span>
+            </li>
+          
+            <li>
+              <span class="rank">8</span>
+              <a href="https://reddit.com/r/worldnews/comments/1ra4j6w/ukrainian_officials_reject_latest_donbas_proposal/" target="_blank">Ukrainian officials reject latest Donbas proposal from US</a>
+              <span class="meta">👍 1,153 💬 82</span>
+            </li>
+          
+            <li>
+              <span class="rank">9</span>
+              <a href="https://reddit.com/r/worldnews/comments/1raevaf/ukraine_offers_japan_battletested_sea_drone_and/" target="_blank">Ukraine Offers Japan Battle-Tested Sea Drone and Interceptor Tech That Drove Russia’s Fleet From Black Sea</a>
+              <span class="meta">👍 983 💬 42</span>
+            </li>
+          
+            <li>
+              <span class="rank">10</span>
+              <a href="https://reddit.com/r/worldnews/comments/1raa7mj/us_ambassador_huckabee_says_israel_has_biblical/" target="_blank">US ambassador Huckabee says Israel has 'biblical Right' to land from Euphrates to Nile</a>
+              <span class="meta">👍 907 💬 409</span>
+            </li>
+          
+        </ul>
+      </div>
+    
+      <div class="section">
+        <h2>💻 Hacker News</h2>
+        <ul>
+          
+            <li>
+              <span class="rank">1</span>
+              <a href="https://thelocalstack.eu/posts/linkedin-identity-verification-privacy/" target="_blank">I Verified My LinkedIn Identity. Here's What I Handed Over</a>
+              <span class="meta">⬆️ 581</span>
+            </li>
+          
+            <li>
+              <span class="rank">2</span>
+              <a href="https://f-droid.org/2026/02/20/twif.html" target="_blank">Keep Android Open</a>
+              <span class="meta">⬆️ 1804</span>
+            </li>
+          
+            <li>
+              <span class="rank">3</span>
+              <a href="https://igorstechnoclub.com/sandbox-exec/" target="_blank">macOS's Little-Known Command-Line Sandboxing Tool</a>
+              <span class="meta">⬆️ 78</span>
+            </li>
+          
+            <li>
+              <span class="rank">4</span>
+              <a href="https://dixken.de/blog/i-found-a-vulnerability-they-found-a-lawyer" target="_blank">I found a Vulnerability. They found a Lawyer</a>
+              <span class="meta">⬆️ 762</span>
+            </li>
+          
+            <li>
+              <span class="rank">5</span>
+              <a href="https://words.filippo.io/dependabot/" target="_blank">Turn Dependabot off</a>
+              <span class="meta">⬆️ 561</span>
+            </li>
+          
+            <li>
+              <span class="rank">6</span>
+              <a href="https://simonwillison.net/2026/Feb/21/claws/" target="_blank">Andrej Karpathy talks about "Claws"</a>
+              <span class="meta">⬆️ 223</span>
+            </li>
+          
+            <li>
+              <span class="rank">7</span>
+              <a href="https://pilk.website/3/facebook-is-absolutely-cooked" target="_blank">Facebook is cooked</a>
+              <span class="meta">⬆️ 1306</span>
+            </li>
+          
+            <li>
+              <span class="rank">8</span>
+              <a href="https://github.com/alvi-se/ai-ublock-blacklist" target="_blank">AI uBlock Blacklist</a>
+              <span class="meta">⬆️ 85</span>
+            </li>
+          
+        </ul>
+      </div>
+    
+      <div class="section">
+        <h2>🐙 GitHub Trending</h2>
+        <ul>
+          
+            <li>
+              <span class="rank">1</span>
+              <a href="https://github.com/vxcontrol/pentagi" target="_blank">vxcontrol/pentagi</a>
+              <p class="desc">✨ Fully autonomous AI Agents system capable of performing co</p>
+              <span class="meta">⭐ 5,000 📝 Go</span>
+            </li>
+          
+            <li>
+              <span class="rank">2</span>
+              <a href="https://github.com/abhigyanpatwari/GitNexus" target="_blank">abhigyanpatwari/GitNexus</a>
+              <p class="desc">GitNexus: The Zero-Server Code Intelligence Engine - GitNexu</p>
+              <span class="meta">⭐ 911 📝 TypeScript</span>
+            </li>
+          
+            <li>
+              <span class="rank">3</span>
+              <a href="https://github.com/obra/superpowers" target="_blank">obra/superpowers</a>
+              <p class="desc">An agentic skills framework & software development methodolo</p>
+              <span class="meta">⭐ 56,731 📝 Shell</span>
+            </li>
+          
+            <li>
+              <span class="rank">4</span>
+              <a href="https://github.com/huggingface/skills" target="_blank">huggingface/skills</a>
+              
+              <span class="meta">⭐ 1,586 📝 Python</span>
+            </li>
+          
+            <li>
+              <span class="rank">5</span>
+              <a href="https://github.com/PowerShell/PowerShell" target="_blank">PowerShell/PowerShell</a>
+              <p class="desc">PowerShell for every system!</p>
+              <span class="meta">⭐ 51,493 📝 C#</span>
+            </li>
+          
+            <li>
+              <span class="rank">6</span>
+              <a href="https://github.com/anthropics/claude-code" target="_blank">anthropics/claude-code</a>
+              <p class="desc">Claude Code is an agentic coding tool that lives in your ter</p>
+              <span class="meta">⭐ 68,244 📝 Shell</span>
+            </li>
+          
+            <li>
+              <span class="rank">7</span>
+              <a href="https://github.com/stan-smith/FossFLOW" target="_blank">stan-smith/FossFLOW</a>
+              <p class="desc">Make beautiful isometric infrastructure diagrams</p>
+              <span class="meta">⭐ 17,658 📝 TypeScript</span>
+            </li>
+          
+            <li>
+              <span class="rank">8</span>
+              <a href="https://github.com/ggml-org/ggml" target="_blank">ggml-org/ggml</a>
+              <p class="desc">Tensor library for machine learning</p>
+              <span class="meta">⭐ 14,027 📝 C++</span>
+            </li>
+          
+        </ul>
+      </div>
+    
+    </div>
+    <footer>
+      <p>由 Hot News Aggregator 自动生成 | 每小时更新</p>
+    </footer>
+  </div>
+</body>
+</html>

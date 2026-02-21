@@ -1,0 +1,26 @@
+{
+  "name": "hot-news-aggregator",
+  "version": "2.0.0",
+  "description": "热点新闻聚合推送系统 - GitHub Actions 版",
+  "main": "src/fetch.js",
+  "scripts": {
+    "start": "node src/fetch.js",
+    "build": "node src/build.js",
+    "test": "node src/test.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "keywords": ["news", "hot", "aggregator", "weibo", "reddit", "hackernews"],
+  "author": "Hot News Bot",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lvenle/hot-news.git"
+  }
+}
